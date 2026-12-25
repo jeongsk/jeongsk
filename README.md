@@ -1,38 +1,38 @@
 # Hi there, I'm Jeongseok 👋
 
-13년 6개월 경력의 소프트웨어 엔지니어입니다. 요즘은 AI 에이전트가 실제 업무를 해내도록 만드는 도구와 워크플로를 만들고 있습니다.
+10년 넘게 소프트웨어를 만들어 온 엔지니어입니다. 요즘은 AI 에이전트가 실제 업무를 해내도록 만드는 도구와 개인 워크플로를 만들고 있습니다.
 
 ## Current Focus
 
-- LangGraph 기반 멀티 에이전트 시스템
-- RAG 파이프라인
-- MCP 도구와 Claude Code 플러그인
-- 워크플로 자동화 (n8n)
+- AI 에이전트 워크플로 · 멀티 에이전트 시스템 (LangGraph)
+- MCP 도구 · Claude Code 플러그인
+- RAG 파이프라인 · 워크플로 자동화 (n8n)
+- iOS · macOS 생산성 앱 (Swift / SwiftUI)
 
 ## Featured Projects
 
-**Claude Code 플러그인**
+**AI 에이전트 도구 · Claude Code**
 
+- **[agenthub](https://github.com/jeongsk/agenthub)** — AI 에이전트 스킬·MCP 서버·플러그인·하네스를 모은 오픈소스 큐레이션 레지스트리 ([agenthub.jeongsk.work](https://agenthub.jeongsk.work))
+- **[claude-deck](https://github.com/jeongsk/claude-deck)** — Stream Deck 같은 iPhone 앱으로 여러 Mac의 Claude Code 진행 상황 보기와 실행 버튼 ([소개](https://jeongsk.github.io/claude-deck/))
 - **[claude-skills](https://github.com/jeongsk/claude-skills)** — Claude Code 플러그인 및 스킬 모음
-- **[glm-coding-plan-statusline](https://github.com/jeongsk/glm-coding-plan-statusline)** — Claude Code에서 GLM Coding Plan 사용량을 실시간으로 보여주는 상태줄 플러그인
-- **[fusion-fugu-coding](https://github.com/jeongsk/fusion-fugu-coding)** — 멀티 리뷰어 코드 리뷰 위원회와 plan→fix→verify 루프
+
+**iOS · macOS 앱**
+
+- **[ai-keyboard-ios](https://github.com/jeongsk/ai-keyboard-ios)** — 한/영 키를 잊어도 되는 iPhone 키보드 (`dkssud → 안녕`, [소개](https://jeongsk.github.io/ai-keyboard-ios/))
+- **[rss-mobile-app](https://github.com/jeongsk/rss-mobile-app)** — 오프라인 본문·기기 내 번역·TTS를 지원하는 iPhone·iPad RSS 리더 '내 RSS'
+- **[hand-mouse](https://github.com/jeongsk/hand-mouse)** — 웹캠 손 추적으로 macOS 마우스를 움직이는 Swift 앱 ([소개](https://jeongsk.github.io/hand-mouse/))
 
 **Obsidian 플러그인**
 
 - **[obsidian-github-inbox-sync](https://github.com/jeongsk/obsidian-github-inbox-sync)** — GitHub 저장소의 inbox 폴더 노트를 vault로 자동 동기화
 - **[obsidian-quartz-publish](https://github.com/jeongsk/obsidian-quartz-publish)** — Obsidian 노트를 Quartz 블로그에 바로 발행
 
-**웹 · macOS · iOS**
-
-- **[agenthub](https://github.com/jeongsk/agenthub)** — AI 에이전트 스킬·MCP 서버·플러그인 큐레이션 레지스트리 ([agenthub.jeongsk.work](https://agenthub.jeongsk.work))
-- **[Loopaper](https://github.com/jeongsk/Loopaper)** — 동영상을 데스크톱 배경으로 무한 재생하는 macOS 라이브 월페이퍼 앱
-- **[VNCAutoResolution](https://github.com/jeongsk/VNCAutoResolution)** — Mac 간 화면 공유(VNC) 시 해상도를 클라이언트에 자동으로 맞추고 HiDPI로 스케일업해 주며, 한/영 입력도 동기화하는 macOS 메뉴 막대 앱
-- **[local-translate](https://github.com/jeongsk/local-translate)** — 로컬 AI 모델로 동작하는 macOS 오프라인 번역 앱
-- **[rss-mobile-app](https://github.com/jeongsk/rss-mobile-app)** — 오프라인 본문·기기 내 번역·TTS를 지원하는 iPhone·iPad RSS 리더 '내 RSS'
+*그 외 프로젝트:* [glm-coding-plan-statusline](https://github.com/jeongsk/glm-coding-plan-statusline) · [fusion-fugu-coding](https://github.com/jeongsk/fusion-fugu-coding) · [VNCAutoResolution](https://github.com/jeongsk/VNCAutoResolution) · [Loopaper](https://github.com/jeongsk/Loopaper) · [local-translate](https://github.com/jeongsk/local-translate)
 
 ## Tech Stack
 
-Python · TypeScript · LangChain / LangGraph · Node.js · n8n · Docker · Obsidian
+Python · TypeScript · Swift / SwiftUI · LangChain / LangGraph · Node.js · n8n · Docker · Obsidian
 
 ## GitHub Stats
 
