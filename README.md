@@ -17,11 +17,12 @@
 - **[claude-deck](https://github.com/jeongsk/claude-deck)** — Stream Deck 같은 iPhone 앱으로 여러 Mac의 Claude Code 진행 상황 보기와 실행 버튼 ([소개](https://jeongsk.github.io/claude-deck/))
 - **[claude-skills](https://github.com/jeongsk/claude-skills)** — Claude Code 플러그인 및 스킬 모음
 
-**iOS · macOS 앱**
+**모바일 · macOS 앱**
 
 - **[ai-keyboard-ios](https://github.com/jeongsk/ai-keyboard-ios)** — 한/영 키를 잊어도 되는 iPhone 키보드 (`dkssud → 안녕`, [소개](https://jeongsk.github.io/ai-keyboard-ios/))
 - **[rss-mobile-app](https://github.com/jeongsk/rss-mobile-app)** — 오프라인 본문·기기 내 번역·TTS를 지원하는 iPhone·iPad RSS 리더 '내 RSS'
 - **[hand-mouse](https://github.com/jeongsk/hand-mouse)** — 웹캠 손 추적으로 macOS 마우스를 움직이는 Swift 앱 ([소개](https://jeongsk.github.io/hand-mouse/))
+- **[eink-app-manager-site](https://github.com/jeongsk/eink-app-manager-site)** — 이북리더기의 알라딘·리디·밀리의서재 앱 업데이트를 확인하고 받는 비공식 Android 앱 '서점 앱 업데이트' ([소개](https://jeongsk.github.io/eink-app-manager-site/))
 
 **Obsidian 플러그인**
 
